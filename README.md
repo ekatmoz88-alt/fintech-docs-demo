@@ -37,7 +37,7 @@ This is a real project that was deployed and operated in its project environment
 
 **Kate Motsar** — Technical Writer | API Documentation | Documentation Engineering
 
-[GitHub profile](https://github.com/ekatmoz88-alt) · [LinkedIn](https://www.linkedin.com/in/ekatmoz88/)
+[GitHub profile](https://github.com/ekatmoz88-alt) · [LinkedIn](https://www.linkedin.com/in/kate-motsar-b56974267/)
 
 
 ## Tags
